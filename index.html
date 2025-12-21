@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="description" content="廿四茶时 - 24节气养生茶饮点单系统">
+  <meta name="theme-color" content="#2d8659">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="廿四茶时">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>廿四茶时 - 节气养生茶饮</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="bg-decoration">
+    <div class="leaf leaf-1"></div>
+    <div class="leaf leaf-2"></div>
+    <div class="leaf leaf-3"></div>
+    <div class="leaf leaf-4"></div>
+    <div class="bubble bubble-1"></div>
+    <div class="bubble bubble-2"></div>
+    <div class="bubble bubble-3"></div>
+  </div>
+
+  <header class="hero">
+    <div class="hero__text">
+      <p class="badge">🌿 节气限定 · 养生茶饮</p>
+      <h1>廿四茶时</h1>
+      <p class="subtitle">顺应时令，自然养生 | 24节气专属茶饮</p>
+    </div>
+    <div class="hero__cup" aria-hidden="true">
+      <div class="cup"></div>
+      <div class="tea-leaves"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="menu-tabs" id="menu-tabs">
+      <button class="tab-btn active" data-category="seasonal">节气限定</button>
+      <button class="tab-btn" data-category="regular">常规低脂</button>
+      <button class="tab-btn" data-category="culture">文创周边</button>
+      <button class="tab-btn" data-category="combo">增值组合</button>
+    </div>
+
+    <section class="menu-section">
+      <div id="menu-content" class="menu-content" aria-live="polite">
+        <!-- 菜单内容将通过JavaScript动态生成 -->
+      </div>
+    </section>
+
+    <section class="order-section" aria-live="polite">
+      <div class="section-head">
+        <h2>🛒 当前订单</h2>
+        <p>修改数量后会自动更新价格</p>
+      </div>
+      <div class="order-card">
+        <div class="order-list-head">
+          <span>品项</span>
+          <span>配置</span>
+          <span>数量</span>
+          <span>小计</span>
+          <span></span>
+        </div>
+        <div id="order-list" class="order-list"></div>
+        <div class="order-total">
+          <span>总计：</span>
+          <strong id="order-total-price">¥0</strong>
+        </div>
+        <div class="order-actions">
+          <button id="clear-order" class="btn ghost">清空订单</button>
+          <button id="submit-order" class="btn primary">提交订单</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>🌱 感谢光临甘四茶时，愿每一杯都带来自然与健康！</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
